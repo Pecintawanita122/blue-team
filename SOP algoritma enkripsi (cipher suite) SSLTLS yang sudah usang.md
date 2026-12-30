@@ -1,12 +1,3 @@
-
-# Project Title
-
-A brief description of what this project does and who it's for
-
-## Documentation
-
-[Documentation](https://linktodocumentation)
-
 # SOP-SEC-TLS-001: Remediasi & Verifikasi TLS (`cipherlist_OBSOLETED` dan `cert_chain_of_trust`) pada Nginx & Edge
 
 | Atribut | Nilai |
