@@ -265,8 +265,14 @@ sudo journalctl -k --since "2026-12-28 21:05:00" --until "2026-12-28 21:10:00" -
 # 2. Cari ralat IO/penyekatan
 sudo journalctl -k --since "2026-12-28 21:05:00" --until "2026-12-28 21:10:00" --no-pager | grep -iE "block|scsi|io_scheduler|timeout|error"
 
-# 3. Cari amaran berkaitan rangkaian/pengurusan interrupt
+# 3. Cari penyebab berkaitan rangkaian/pengurusan interrupt
 sudo journalctl -k --since "2026-12-28 21:05:00" --until "2026-12-28 21:10:00" --no-pager | grep -iE "eth|nic|irq|softirq|net"
+
+# cek juga sama ada journald simpan log kernel (sebab -k tadi kosong)
+journalctl --since "2026-12-29 03:55:00" --until "2026-12-29 04:15:00" --no-pager | grep -i "kernel"
+
+# cek konfigurasi journald
+grep -E "^Storage|^SystemMaxUse|^MaxRetentionSec" /etc/systemd/journald.conf
 ```
 
 **Kriteria verifikasi:**
