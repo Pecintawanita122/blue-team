@@ -28,23 +28,15 @@ Perhatikan:
 - maxauthtries 3 → maksimal tiga percobaan autentikasi per koneksi.
 
 Cek koneksi jaringan & listening port yang tidak biasa:
-
-Bash
 ss -tunap | head -n 50
 
 #Jalankan perintah berikut untuk melihat apakah ada login langsung sebagai root atau eskalasi hak akses:
-
-Bash
 journalctl -u sshd --since "48 hours ago" --no-pager | grep -iE "root|sudo|failed|invalid"
 
 #Verifikasi: Seluruh IP dan waktu login sesuai dengan jadwal kerja atau automasi kamu.
-
-Bash
 who -a; last -n 20
 
 #Filter log layanan tanpa mencocokkan hostname
-
-Bash
 journalctl --since "48 hours ago" --no-pager \
   | awk '{$1=$2=$3=$4=""; print $0}' \
   | grep -iE "backup|mysqld|exporter|wazuh|timeout|latency" \
