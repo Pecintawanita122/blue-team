@@ -1,7 +1,3 @@
-Berikut SOP **Deteksi dan Penanganan Serangan Phishing (Phishing Detection and Incident Response)** yang disusun dengan format dokumentasi operasional keamanan informasi. SOP ini dapat digunakan sebagai dokumentasi tim IT Support, SOC Analyst, Security Operations, maupun sebagai project portofolio Cyber Security di GitHub.
-
-Dokumen mencakup proses identifikasi, analisis email, investigasi URL, containment, eradikasi, recovery, hingga pelaporan insiden.
-
 # **SOP DETEKSI DAN PENANGANAN SERANGAN PHISHING**
 
 **Dokumen SOP Keamanan Informasi**
