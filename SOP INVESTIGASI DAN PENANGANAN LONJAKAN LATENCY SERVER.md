@@ -253,6 +253,20 @@ sudo journalctl -k \
 --since "<START_TIMESTAMP>" \
 --until "<END_TIMESTAMP>" \
 --no-pager
+
+sudo journalctl -k \
+--since "2026-12-28 21:05:00" \
+--until "2026-12-28 21:10:00" \
+--no-pager
+
+# 1. Cari amaran berkaitan split lock (pengurangan kelajuan buatan oleh kernel)
+sudo journalctl -k --since "2026-12-28 21:05:00" --until "2026-12-28 21:10:00" --no-pager | grep -i "split_lock\|split lock"
+
+# 2. Cari ralat IO/penyekatan
+sudo journalctl -k --since "2026-12-28 21:05:00" --until "2026-12-28 21:10:00" --no-pager | grep -iE "block|scsi|io_scheduler|timeout|error"
+
+# 3. Cari amaran berkaitan rangkaian/pengurusan interrupt
+sudo journalctl -k --since "2026-12-28 21:05:00" --until "2026-12-28 21:10:00" --no-pager | grep -iE "eth|nic|irq|softirq|net"
 ```
 
 **Kriteria verifikasi:**
