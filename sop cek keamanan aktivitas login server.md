@@ -1,5 +1,3 @@
-Saya susun ulang menjadi SOP operasional **Monitoring, Audit, dan Hardening SSH Server Linux (Ubuntu Server)**. Saya juga memperbaiki beberapa perintah agar hasil pemeriksaan lebih akurat, menambahkan konfigurasi SSH Key Authentication, menonaktifkan password authentication, serta implementasi Fail2ban untuk mitigasi brute-force.
-
 SOP ini dapat digunakan sebagai dokumentasi pekerjaan Sysadmin, IT Security, maupun SOC Analyst.
 
 **STANDARD OPERATING PROCEDURE**
