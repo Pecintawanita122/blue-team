@@ -4,7 +4,7 @@
 
 **Topik:** Validasi dan Penanganan Temuan *Certificate Revocation URI Missing (`cert_revocation`)*
 
-**Platform Pemindai:** `[Nama_Aplikasi_Scanner]` (contoh: Langlang)
+**Platform Pemindai:** `[Nama_Aplikasi_Scanner]`
 
 **Target Aset:** `[Domain_Target]` / `[IP_Publik_Target]` (Port TLS/HTTPS, mis. `maspandu.id:443`)
 
