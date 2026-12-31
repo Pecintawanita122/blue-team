@@ -1,11 +1,3 @@
-# Project Title
-
-A brief description of what this project does and who it's for
-
-## Documentation
-
-[Documentation](https://www.google.com/search?q=https://linktodocumentation)
-
 # SOP: Penanganan Kenaikan Memori (RAM) & Pembatasan Kontainer SQL Server
 
 | Atribut | Keterangan |
